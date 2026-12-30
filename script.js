@@ -600,8 +600,8 @@
         formStatus.appendChild(document.createTextNode('. Please email directly at '));
 
         const emailLink = document.createElement('a');
-        emailLink.href = 'mailto:shubham.v.kale3355@gmail.com';
-        emailLink.textContent = 'shubham.v.kale3355@gmail.com';
+        emailLink.href = 'mailto:shubham.v.kale000@gmail.com';
+        emailLink.textContent = 'shubham.v.kale000@gmail.com';
         formStatus.appendChild(emailLink);
 
         formStatus.appendChild(document.createTextNode('.'));
