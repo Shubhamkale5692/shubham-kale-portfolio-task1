@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website of Shubham Kale — Third Year B.Sc. Blockchain Technology student at Savitribai Phule Pune University, Pune, India.">
+  <meta name="author" content="Shubham Kale">
+  <title>Shubham Kale | Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts with graceful system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- Top scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Shubham Kale Home">
+        <img src="assets/profile-photo.jpg" alt="Shubham Kale" class="brand-photo">
+        <span class="brand-text">Shubham Kale<span class="accent-dot"></span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Get in Touch</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to dark mode"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Backdrop -->
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="section hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="grid-overlay"></div>
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Web Development Intern · Navodita Infotech
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Shubham Kale</h1>
+
+          <p class="hero-role" aria-live="polite">
+            <span class="role-prefix">&gt;_</span>
+            <span id="typedRole">Blockchain Technology Student</span>
+            <span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-meta-line">
+            Third Year B.Sc. Blockchain Technology &middot; Pune, India
+          </p>
+
+          <p class="hero-description">
+            I am a Blockchain Technology student interested in Web Development, Blockchain
+            Development, Smart Contracts and Web3. I enjoy learning new technologies and
+            building responsive, user-friendly web applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <a href="assets/Shubham_Kale_Resume.pdf" class="btn btn-secondary" download="Shubham_Kale_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Links">
+            <a href="https://github.com/Shubhamkale5692" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub profile" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"></path>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/shubhamkale5692/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn profile" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0Z"></path>
+              </svg>
+            </a>
+            <a href="mailto:shubham.v.kale3355@gmail.com" class="social-link" aria-label="Send email to Shubham Kale" title="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="profile-card">
+            <div class="profile-card-header">
+              <span class="terminal-dot red" aria-hidden="true"></span>
+              <span class="terminal-dot yellow" aria-hidden="true"></span>
+              <span class="terminal-dot green" aria-hidden="true"></span>
+              <span class="terminal-title">profile.config.js</span>
+            </div>
+
+            <div class="avatar-showcase">
+              <svg class="node-network" viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <line x1="60" y1="45" x2="160" y2="90" stroke="currentColor" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="4 4"/>
+                <line x1="260" y1="40" x2="160" y2="90" stroke="currentColor" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="4 4"/>
+                <line x1="50" y1="145" x2="160" y2="90" stroke="currentColor" stroke-opacity="0.2" stroke-width="1.5"/>
+                <line x1="270" y1="140" x2="160" y2="90" stroke="currentColor" stroke-opacity="0.2" stroke-width="1.5"/>
+                <line x1="60" y1="45" x2="260" y2="40" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+                <line x1="50" y1="145" x2="270" y2="140" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+                <circle cx="60" cy="45" r="7" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+                <circle cx="260" cy="40" r="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+                <circle cx="50" cy="145" r="6" fill="var(--surface)" stroke="var(--accent-secondary)" stroke-width="2"/>
+                <circle cx="270" cy="140" r="7" fill="var(--surface)" stroke="var(--accent-secondary)" stroke-width="2"/>
+              </svg>
+              <div class="avatar-frame">
+                <img src="assets/profile-photo.jpg" alt="Portrait photo of Shubham Kale" class="avatar-photo" loading="eager">
+              </div>
+            </div>
+
+            <div class="code-snippet">
+              <pre><code><span class="code-key">const</span> profile = {
+  <span class="code-prop">name</span>: <span class="code-str">"Shubham Kale"</span>,
+  <span class="code-prop">degree</span>: <span class="code-str">"B.Sc. Blockchain Technology"</span>,
+  <span class="code-prop">academicYear</span>: <span class="code-str">"Third Year"</span>,
+  <span class="code-prop">expectedGraduation</span>: <span class="code-str">2027</span>,
+  <span class="code-prop">university</span>: <span class="code-str">"Savitribai Phule Pune University"</span>,
+  <span class="code-prop">location</span>: <span class="code-str">"Pune, India"</span>
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"></path>
+        </svg>
+      </a>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Focused on Clean Web Craft &amp; Blockchain Fundamentals</h2>
+          <p class="section-subtitle">
+            Combining academic study in Blockchain Technology with practical web development.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am <strong>Shubham Kale</strong>, a <strong>Third Year B.Sc. Blockchain Technology</strong>
+              student at <strong>Savitribai Phule Pune University</strong>. This portfolio was created
+              as Task 1 for the <strong>Web Development Internship at Navodita Infotech</strong>.
+            </p>
+            <p>
+              I have a strong interest in <strong>Web Development</strong> and
+              <strong>Blockchain Technology</strong>, especially <strong>Smart Contracts</strong>,
+              <strong>Web3</strong>, and <strong>decentralized applications (DApps)</strong>.
+              I enjoy building practical projects and continuously improving my development skills
+              across both frontend and backend technologies.
+            </p>
+
+            <div class="about-actions">
+              <a href="#contact" class="btn btn-primary">Let's Connect</a>
+              <a href="assets/Shubham_Kale_Resume.pdf" class="btn btn-secondary" download="Shubham_Kale_Resume.pdf" target="_blank" rel="noopener noreferrer">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download Resume
+              </a>
+            </div>
+          </div>
+
+          <div class="about-details reveal reveal-delay">
+            <div class="info-card">
+              <h3 class="info-card-title">Quick Snapshot</h3>
+              <dl class="info-list">
+                <div class="info-item">
+                  <dt>Full Name</dt>
+                  <dd>Shubham Kale</dd>
+                </div>
+                <div class="info-item">
+                  <dt>Degree</dt>
+                  <dd>B.Sc. Blockchain Technology (Third Year)</dd>
+                </div>
+                <div class="info-item">
+                  <dt>University</dt>
+                  <dd>Savitribai Phule Pune University</dd>
+                </div>
+                <div class="info-item">
+                  <dt>Expected Graduation</dt>
+                  <dd>2027</dd>
+                </div>
+                <div class="info-item">
+                  <dt>Location</dt>
+                  <dd>Pune, India</dd>
+                </div>
+                <div class="info-item">
+                  <dt>Email</dt>
+                  <dd><a href="mailto:shubham.v.kale3355@gmail.com">shubham.v.kale3355@gmail.com</a></dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="focus-cards">
+              <div class="mini-card">
+                <div class="mini-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Responsive Web Design</h4>
+                  <p>Mobile-first layouts that adapt cleanly across phones, tablets, and desktops.</p>
+                </div>
+              </div>
+              <div class="mini-card">
+                <div class="mini-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                    <polyline points="2 17 12 22 22 17"></polyline>
+                    <polyline points="2 12 12 17 22 12"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Blockchain Studies</h4>
+                  <p>Exploring distributed ledgers, smart contract concepts, and web integration.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title">Technologies, Tools &amp; Stack</h2>
+          <p class="section-subtitle">
+            Blockchain, frontend, backend, database, and developer tools from my academic and project work.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter technical skills by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-skill-filter="all">All</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="frontend">Frontend</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="blockchain">Blockchain</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="backend">Backend &amp; DB</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="tools">Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Frontend -->
+          <article class="skill-card reveal" data-skill-category="frontend">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">HTML</div>
+              <span class="skill-badge">Frontend</span>
+            </div>
+            <h3>HTML5</h3>
+            <p>Semantic document structure, accessible markup, and responsive web foundations.</p>
+            <div class="skill-tags">
+              <span>Semantic HTML</span>
+              <span>Forms</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="frontend">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">CSS</div>
+              <span class="skill-badge">Frontend</span>
+            </div>
+            <h3>CSS3</h3>
+            <p>Responsive styling using Flexbox, CSS Grid, custom properties, and transitions.</p>
+            <div class="skill-tags">
+              <span>Flexbox</span>
+              <span>Grid</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="frontend">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">JS</div>
+              <span class="skill-badge">Frontend</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Interactive web functionality, DOM manipulation, and application logic.</p>
+            <div class="skill-tags">
+              <span>ES6+</span>
+              <span>DOM</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="frontend">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">REACT</div>
+              <span class="skill-badge muted">In Progress</span>
+            </div>
+            <h3>React.js</h3>
+            <p>Component-based JavaScript library for building modern user interfaces.</p>
+            <div class="skill-tags">
+              <span>Components</span>
+              <span>UI</span>
+            </div>
+          </article>
+
+          <!-- Blockchain -->
+          <article class="skill-card reveal" data-skill-category="blockchain">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">SOL</div>
+              <span class="skill-badge accent">Blockchain</span>
+            </div>
+            <h3>Solidity</h3>
+            <p>Smart contract programming language for Ethereum-based decentralized applications.</p>
+            <div class="skill-tags">
+              <span>Smart Contracts</span>
+              <span>EVM</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="blockchain">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">ETH</div>
+              <span class="skill-badge accent">Blockchain</span>
+            </div>
+            <h3>Ethereum</h3>
+            <p>Decentralized blockchain platform for building and deploying smart contracts.</p>
+            <div class="skill-tags">
+              <span>Blockchain</span>
+              <span>Smart Contracts</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="blockchain">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">SC</div>
+              <span class="skill-badge accent">Blockchain</span>
+            </div>
+            <h3>Smart Contract Development</h3>
+            <p>Writing, testing, and deploying decentralized smart contracts on EVM networks.</p>
+            <div class="skill-tags">
+              <span>Solidity</span>
+              <span>Deployment</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="blockchain">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">MM</div>
+              <span class="skill-badge accent">Blockchain</span>
+            </div>
+            <h3>MetaMask</h3>
+            <p>Browser wallet used for interacting with Ethereum networks and decentralized apps.</p>
+            <div class="skill-tags">
+              <span>Wallet</span>
+              <span>Web3</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="blockchain">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">RMX</div>
+              <span class="skill-badge accent">Blockchain</span>
+            </div>
+            <h3>Remix IDE</h3>
+            <p>Web-based IDE for writing, compiling, testing, and deploying Solidity contracts.</p>
+            <div class="skill-tags">
+              <span>Solidity IDE</span>
+              <span>Testing</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="blockchain">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">WEB3</div>
+              <span class="skill-badge accent">Blockchain</span>
+            </div>
+            <h3>Web3</h3>
+            <p>Connecting web frontends with blockchain networks and smart contract workflows.</p>
+            <div class="skill-tags">
+              <span>Web3.js</span>
+              <span>Integration</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="blockchain">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">DAPP</div>
+              <span class="skill-badge accent">Blockchain</span>
+            </div>
+            <h3>DApps</h3>
+            <p>Building decentralized applications combining smart contracts with web interfaces.</p>
+            <div class="skill-tags">
+              <span>Decentralized Apps</span>
+              <span>Frontend + Web3</span>
+            </div>
+          </article>
+
+          <!-- Backend & Database -->
+          <article class="skill-card reveal" data-skill-category="backend">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">GO</div>
+              <span class="skill-badge">Backend</span>
+            </div>
+            <h3>Go</h3>
+            <p>Programming language for backend development and efficient server-side services.</p>
+            <div class="skill-tags">
+              <span>Golang</span>
+              <span>Backend</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="backend">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">MDB</div>
+              <span class="skill-badge">Database</span>
+            </div>
+            <h3>MongoDB</h3>
+            <p>NoSQL document database for flexible application data storage.</p>
+            <div class="skill-tags">
+              <span>NoSQL</span>
+              <span>Database</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="backend">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">SQL</div>
+              <span class="skill-badge">Database</span>
+            </div>
+            <h3>SQL</h3>
+            <p>Structured query language for managing and querying relational databases.</p>
+            <div class="skill-tags">
+              <span>Relational DB</span>
+              <span>Queries</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="backend">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">API</div>
+              <span class="skill-badge">Backend</span>
+            </div>
+            <h3>REST APIs</h3>
+            <p>Designing and integrating HTTP-based APIs for frontend-backend communication.</p>
+            <div class="skill-tags">
+              <span>HTTP</span>
+              <span>JSON</span>
+            </div>
+          </article>
+
+          <!-- Tools -->
+          <article class="skill-card reveal" data-skill-category="tools">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">GIT</div>
+              <span class="skill-badge muted">Tool</span>
+            </div>
+            <h3>Git</h3>
+            <p>Distributed version control for tracking source code changes and history.</p>
+            <div class="skill-tags">
+              <span>Version Control</span>
+              <span>Branching</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="tools">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">GH</div>
+              <span class="skill-badge muted">Tool</span>
+            </div>
+            <h3>GitHub</h3>
+            <p>Repository hosting, code management, and collaborative development workflows.</p>
+            <div class="skill-tags">
+              <span>Repositories</span>
+              <span>Collaboration</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="tools">
+            <div class="skill-card-top">
+              <div class="skill-icon" aria-hidden="true">VSC</div>
+              <span class="skill-badge muted">Tool</span>
+            </div>
+            <h3>VS Code</h3>
+            <p>Primary code editor for web development, smart contracts, and project workflows.</p>
+            <div class="skill-tags">
+              <span>Editor</span>
+              <span>Extensions</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Currently Learning (Separate from Established Skills) -->
+        <div class="learning-panel reveal">
+          <div class="learning-header">
+            <span class="skill-badge accent">Currently Learning</span>
+            <h3>Technologies &amp; Topics I'm Exploring</h3>
+            <p>Listed separately from my established skills above.</p>
+          </div>
+          <ul class="learning-chips">
+            <li>Advanced React.js</li>
+            <li>Hardhat</li>
+            <li>Smart Contract Auditing</li>
+            <li>DeFi</li>
+            <li>Blockchain Interoperability</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Projects</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Blockchain and web development projects showcasing practical application of my skills.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-project-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="blockchain">Blockchain</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="web">Web Development</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- DonorChain (Custom Visual Illustration) -->
+          <article class="project-card reveal" data-project-category="blockchain">
+            <div class="project-preview preview-donorchain" role="img" aria-label="Custom blockchain donation visual illustration for DonorChain (not an actual website screenshot)">
+              <span class="project-tag illustration-tag">Visual Illustration</span>
+              <div class="visual-stage">
+                <div class="donor-chain-row" aria-hidden="true">
+                  <div class="chain-block">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                      <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                      <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                    <span>#01</span>
+                  </div>
+                  <div class="chain-connector"></div>
+                  <div class="chain-block chain-block-center">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                    </svg>
+                    <span>#02</span>
+                  </div>
+                  <div class="chain-connector"></div>
+                  <div class="chain-block">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span>#03</span>
+                  </div>
+                </div>
+                <div class="visual-caption" aria-hidden="true">
+                  <span class="visual-title">DONORCHAIN</span>
+                  <span class="visual-sub">BLOCKCHAIN · DONATIONS</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Blockchain</span>
+              </div>
+              <h3>DonorChain</h3>
+              <p>
+                A blockchain-based donation platform designed to enable transparent, secure and
+                traceable donations between donors and recipient organizations.
+              </p>
+              <ul class="tech-list">
+                <li>Solidity</li>
+                <li>React</li>
+                <li>Web3.js</li>
+                <li>MetaMask</li>
+                <li>MongoDB</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project-id="donorchain">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Food Donation Platform (Custom Visual Illustration) -->
+          <article class="project-card reveal" data-project-category="web">
+            <div class="project-preview preview-food" role="img" aria-label="Custom food sharing and donation visual illustration for Food Donation Platform (not an actual website screenshot)">
+              <span class="project-tag illustration-tag">Visual Illustration</span>
+              <div class="visual-stage">
+                <div class="food-hub" aria-hidden="true">
+                  <div class="food-node">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+                      <path d="M7 2v20"></path>
+                      <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+                    </svg>
+                  </div>
+                  <div class="food-arc"></div>
+                  <div class="food-center-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"></path>
+                      <path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"></path>
+                      <path d="m2 15 6 6"></path>
+                      <path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"></path>
+                    </svg>
+                  </div>
+                  <div class="food-arc"></div>
+                  <div class="food-node">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="9" cy="7" r="4"></circle>
+                      <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="visual-caption" aria-hidden="true">
+                  <span class="visual-title">FOOD DONATION</span>
+                  <span class="visual-sub">SHARE · CONNECT · CARE</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Web Development</span>
+              </div>
+              <h3>Food Donation Platform</h3>
+              <p>
+                A platform connecting food donors, restaurants and charitable organizations with
+                people in need. It includes food donation listings, donor details, food request
+                forms, donation management and status tracking.
+              </p>
+              <ul class="tech-list">
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>SQL</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project-id="food-donation">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Personal Portfolio Website (Custom Browser Mockup Illustration) -->
+          <article class="project-card reveal" data-project-category="web">
+            <div class="project-preview preview-portfolio" role="img" aria-label="Custom developer portfolio browser mockup illustration for Personal Portfolio Website (not an actual website screenshot)">
+              <span class="project-tag illustration-tag">Visual Illustration</span>
+              <div class="visual-stage">
+                <div class="browser-mockup" aria-hidden="true">
+                  <div class="browser-bar">
+                    <span class="b-dot red"></span>
+                    <span class="b-dot yellow"></span>
+                    <span class="b-dot green"></span>
+                    <span class="browser-url">shubham-kale / portfolio</span>
+                  </div>
+                  <div class="browser-body">
+                    <div class="browser-sidebar">
+                      <div class="mini-avatar">SK</div>
+                      <span class="mini-pill"></span>
+                      <span class="mini-pill short"></span>
+                    </div>
+                    <div class="browser-main">
+                      <span class="code-line kw">&lt;section id=&quot;projects&quot;&gt;</span>
+                      <span class="code-line indent fn">.grid { display: grid; }</span>
+                      <span class="code-line indent str">theme: &quot;responsive&quot;</span>
+                      <span class="code-line kw">&lt;/section&gt;</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Web Development</span>
+              </div>
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                A responsive portfolio showcasing my introduction, technical skills, education
+                and projects.
+              </p>
+              <ul class="tech-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project-id="portfolio">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pulse Fitness (Custom CSS Visual Illustration) -->
+          <article class="project-card reveal" data-project-category="web">
+            <div class="project-preview preview-fitness" role="img" aria-label="Custom fitness-themed visual illustration for Pulse Fitness (not an actual website screenshot)">
+              <span class="project-tag illustration-tag">Visual Illustration</span>
+              <div class="fitness-visual">
+                <div class="fitness-ring" aria-hidden="true"></div>
+                <svg class="pulse-wave" viewBox="0 0 240 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M4 34H54L68 18L82 48L98 10L114 52L128 24L140 34H178L190 22L202 42L214 34H236" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="fitness-wordmark" aria-hidden="true">
+                  <svg class="dumbbell-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6.5 6.5 11 11"></path>
+                    <path d="m21 21-1-1"></path>
+                    <path d="m3 3 1 1"></path>
+                    <path d="m18 22 4-4"></path>
+                    <path d="m2 6 4-4"></path>
+                    <path d="m3 10 7-7"></path>
+                    <path d="m14 21 7-7"></path>
+                  </svg>
+                  <span class="fitness-title">PULSE</span>
+                  <span class="fitness-sub">FITNESS</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Web Development</span>
+              </div>
+              <h3>Pulse Fitness</h3>
+              <p>
+                A modern fitness website designed to provide an engaging platform for fitness enthusiasts.
+              </p>
+              <div class="project-category-meta">
+                <span><strong>Category:</strong> Fitness Website</span>
+                <span><strong>Type:</strong> Web Development</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project-id="pulse-fitness">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Experimental & Learning Projects (Separate from Featured Projects) -->
+        <div class="subsection-block reveal">
+          <div class="subsection-header">
+            <span class="section-eyebrow">Experimental &amp; Learning</span>
+            <h3>Exploratory Blockchain &amp; Web3 Practicals</h3>
+            <p>
+              Topics and prototypes discussed or worked on for learning purposes—listed separately
+              from the featured projects above.
+            </p>
+          </div>
+          <div class="experimental-grid">
+            <article class="exp-card">
+              <span class="exp-label">Zero-Knowledge Proofs</span>
+              <h4>MidnightVerify</h4>
+              <p>Privacy-preserving eligibility verification using Zero-Knowledge Proofs.</p>
+            </article>
+            <article class="exp-card">
+              <span class="exp-label">Midnight Network</span>
+              <h4>Midnight Counter DApp</h4>
+              <p>Counter DApp exploration on the Midnight Network.</p>
+            </article>
+            <article class="exp-card">
+              <span class="exp-label">Midnight Network · 1AM Wallet</span>
+              <h4>Private Bidding DApp</h4>
+              <p>Private bidding DApp exploration using Midnight Network and 1AM Wallet.</p>
+            </article>
+            <article class="exp-card">
+              <span class="exp-label">Interoperability Practical</span>
+              <h4>Hyperlane Warp Route</h4>
+              <p>Testnet interoperability practical using Hyperlane Warp Route.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic Background &amp; Certifications</h2>
+          <p class="section-subtitle">
+            Undergraduate education, internship task, and completed certifications.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Primary Degree -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-status">Current Status: Third Year</span>
+                  <h3>B.Sc. in Blockchain Technology</h3>
+                  <p class="timeline-place">Savitribai Phule Pune University</p>
+                </div>
+                <span class="timeline-date">Expected Graduation: 2027</span>
+              </div>
+              <p class="timeline-desc">
+                Pursuing undergraduate studies in Blockchain Technology at Savitribai Phule Pune
+                University with focus on web development, smart contracts, and Web3.
+              </p>
+              <div class="timeline-meta-row">
+                <span class="meta-chip">Third Year</span>
+                <span class="meta-chip">Expected 2027</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Internship -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker marker-accent" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-status accent">Internship</span>
+                  <h3>Web Development Intern</h3>
+                  <p class="timeline-place">Navodita Infotech</p>
+                </div>
+                <span class="timeline-date">Task 1</span>
+              </div>
+              <p class="timeline-desc">
+                Task 1 – Personal Portfolio Website, built using HTML5, CSS3, and vanilla JavaScript.
+              </p>
+              <div class="timeline-meta-row">
+                <span class="meta-chip">Navodita Infotech</span>
+                <span class="meta-chip">Task 1 – Personal Portfolio Website</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Certifications -->
+        <div class="subsection-block reveal">
+          <div class="subsection-header">
+            <span class="section-eyebrow">Certifications</span>
+            <h3>Courses &amp; Certifications</h3>
+          </div>
+          <div class="cert-grid">
+            <article class="cert-card">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>The Complete Full-Stack Web Development Bootcamp</h4>
+                <p>Udemy &middot; 2025</p>
+              </div>
+            </article>
+            <article class="cert-card">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Coding and Programming</h4>
+                <p>Samsung Innovation Campus</p>
+              </div>
+            </article>
+            <article class="cert-card">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Java Basic Programming</h4>
+                <p>Mindluster</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Interested in discussing web development, blockchain studies, or collaboration? Send a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Contact Details</h3>
+            <p class="contact-lead">
+              Feel free to reach out via email, phone, LinkedIn, or GitHub for web development
+              or blockchain opportunities and collaborations.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div class="contact-card-text">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:shubham.v.kale3355@gmail.com" id="emailAddress">shubham.v.kale3355@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address" title="Copy email">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div class="contact-card-text">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+917972015757">+91 7972015757</a>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="contact-card-text">
+                  <span class="contact-label">City</span>
+                  <span>Pune, India</span>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </div>
+                <div class="contact-card-text">
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/shubhamkale5692/" target="_blank" rel="noopener noreferrer">linkedin.com/in/shubhamkale5692</a>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"></path>
+                  </svg>
+                </div>
+                <div class="contact-card-text">
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/Shubhamkale5692" target="_blank" rel="noopener noreferrer">github.com/Shubhamkale5692</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal reveal-delay" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nameInput">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="nameInput" name="name" placeholder="Enter your name" autocomplete="name" required>
+                <small class="error-message" id="nameError"></small>
+              </div>
+              <div class="form-group">
+                <label for="emailInput">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="emailInput" name="email" placeholder="you@example.com" autocomplete="email" required>
+                <small class="error-message" id="emailError"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subjectInput">Subject <span aria-hidden="true">*</span></label>
+              <input type="text" id="subjectInput" name="subject" placeholder="What is this regarding?" required>
+              <small class="error-message" id="subjectError"></small>
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="messageInput">Message <span aria-hidden="true">*</span></label>
+                <span class="char-count" id="charCount">0 / 500</span>
+              </div>
+              <textarea id="messageInput" name="message" rows="5" maxlength="500" placeholder="Write your message here..." required></textarea>
+              <small class="error-message" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-disclaimer">
+              Note: This form is not yet connected to an email service. Integrate Formspree or a
+              backend endpoint to receive submissions, or email directly at
+              <a href="mailto:shubham.v.kale3355@gmail.com" class="text-link">shubham.v.kale3355@gmail.com</a>.
+            </p>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true">SK</span>
+          <span class="brand-text">Shubham Kale</span>
+        </a>
+        <p>B.Sc. Blockchain Technology · Savitribai Phule Pune University · Web Development Intern at Navodita Infotech</p>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <p class="footer-copy">&copy; <span id="currentYear">2026</span> Shubham Kale. Built with HTML, CSS &amp; Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <span class="modal-eyebrow" id="modalCategory">Category</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p class="modal-description" id="modalDescription"></p>
+      <div class="modal-section">
+        <h4>Key Highlights</h4>
+        <ul id="modalHighlights"></ul>
+      </div>
+      <div class="modal-section" id="modalTechSection">
+        <h4>Technologies</h4>
+        <ul class="tech-list" id="modalTech"></ul>
+      </div>
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-primary btn-sm" id="modalCta">Close &amp; Contact</a>
+        <button type="button" class="btn btn-secondary btn-sm" id="modalDismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
